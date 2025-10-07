@@ -1,0 +1,16 @@
+# use an official openJDK for run time as base image
+FROM openjdk:17-jdk-slim
+
+# set the working directory inside the container
+
+WORKDIR /app
+
+#copy the contents of working directory to the container
+
+COPY . .
+# compile the java program
+
+RUN javac Fibopnacci.java
+
+
+CMD ["java","Fibonacci"]
